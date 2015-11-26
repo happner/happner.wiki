@@ -8,8 +8,27 @@ Testing
 -------
 - full testing of happn and happner
 
-Security Models:
+Security:
 ---------------------------
-- authenticate and authorise
-- just authenticate
-- open
+- models
+ - authenticate and authorise
+ - just authenticate
+ - open
+- security credential propagation
+- ttl on sessions
+
+Web configuration and middleware
+--------------------------------
+- extend and upgrade
+
+Miscellaneous
+-------------
+- happner proxy
+- map remote happners into hostnames
+- peer to peer / bidirectional mesh links
+- levelDB plugin
+- automatic testing & benchmarking
+- make Primus optional
+- spinning up and config server of meshes (horizontal scaling etc.)
+- support for Node.js 5+
+
