@@ -2,7 +2,8 @@ Optimization
 -------------
 - wildcard sorting/response caching
 - LRU cache on client for keys
-- path collapse on happn service, and publication of data change to listening client only once - listening client iterates through delegates
+- path collapse on happn service, and publication of data change to listening client only once - listening client iterates through delegates 
+ - on server side differentiate between socket and direct clients (socket gets signalled only once per publication cycle) 
 
 Testing
 -------
