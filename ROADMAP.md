@@ -1,4 +1,5 @@
 Security Models:
-authenticate and authorise
-just authenticate
-open
+---------------------------
+- authenticate and authorise
+- just authenticate
+- open
