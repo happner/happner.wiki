@@ -1,3 +1,8 @@
+Startup
+-------
+- mesh is listening for client/endpoints before ready, components not started yet
+- mesh cannot start if endpoint is not available, it should instead retry
+
 Optimization
 -------------
 - wildcard sorting/response caching
