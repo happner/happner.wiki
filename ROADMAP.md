@@ -31,12 +31,16 @@ Web configuration and middleware
 --------------------------------
 - extend and upgrade
 
+Data and Storage
+----------------
+- levelDB plugin
+- extend data "routes" to specify collection/table name
+
 Miscellaneous
 -------------
 - happner proxy
 - map remote happners into hostnames
 - peer to peer / bidirectional mesh links
-- levelDB plugin
 - automatic testing & benchmarking
 - make Primus optional
 - spinning up and config server of meshes (horizontal scaling etc.)
