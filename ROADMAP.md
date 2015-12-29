@@ -5,7 +5,7 @@ Startup
 
 Restarting
 ----------
-- auto reconnect clients/endpoints
+- verify auto reconnect is fully functional for clients/endpoints
 - events on disconnect/reconnect for clients/endpoints
 
 Optimization
