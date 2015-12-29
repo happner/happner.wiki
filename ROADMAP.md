@@ -8,6 +8,10 @@ Restarting
 - verify auto reconnect is fully functional for clients/endpoints
 - events on disconnect/reconnect for clients/endpoints
 
+Exchange
+--------
+- make available some detail of the caller client/mesh/component in the function being called
+
 Optimization
 -------------
 - wildcard sorting/response caching
