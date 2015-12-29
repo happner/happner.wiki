@@ -3,6 +3,10 @@ Startup
 - mesh is listening for client/endpoints before ready, components not started yet
 - mesh cannot start if endpoint is not available, it should instead retry
 
+Restarting
+----------
+- events on disconnect/reconnect for clients/endpoints
+
 Optimization
 -------------
 - wildcard sorting/response caching
