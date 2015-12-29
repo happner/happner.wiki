@@ -5,6 +5,7 @@ Startup
 
 Restarting
 ----------
+- auto reconnect clients/endpoints
 - events on disconnect/reconnect for clients/endpoints
 
 Optimization
