@@ -12,6 +12,10 @@ Exchange
 --------
 - make available some detail of the caller client/mesh/component in the function being called
 
+Endpoints
+---------
+- Ability to add and remove endpoints dynamically.
+
 Optimization
 -------------
 - wildcard sorting/response caching
