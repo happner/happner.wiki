@@ -8,9 +8,11 @@ Restarting
 - verify auto reconnect is fully functional for clients/endpoints
 - events on disconnect/reconnect for clients/endpoints
 
-Exchange
---------
+Exchange/Events
+---------------
 - make available some detail of the caller client/mesh/component in the function being called
+- Configured to cache events/method-requests when endpoint is **briefly** down
+- Configured to **Error to method caller** properly when endpoint is down.
 
 Endpoints
 ---------
