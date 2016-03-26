@@ -56,5 +56,5 @@ Miscellaneous
 - make Primus optional
 - spinning up and config server of meshes (horizontal scaling etc.)
 - support for Node.js 5+
-- use happner.js config/default if defined when components: { name: {/* but nothing else */}
+- use happner.js config/autoload if defined when components: { name: {/* but nothing else */}
 
