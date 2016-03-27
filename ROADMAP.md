@@ -58,4 +58,4 @@ Miscellaneous
 - support for Node.js 5+
 - use happner.js config/autoload if defined when components: { name: {/* but nothing else */}
 - config autoloader should validate format and error accordingly
-
+- create asset packager as system module (allow for autoloaded components to add resources to package from their own happner.js)
