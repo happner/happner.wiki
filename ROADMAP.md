@@ -41,6 +41,7 @@ Security:
 Web configuration and middleware
 --------------------------------
 - extend and upgrade
+- allow declaration of external middleware (eg bodyParser)
 
 Data and Storage
 ----------------
