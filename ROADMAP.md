@@ -61,4 +61,4 @@ Miscellaneous
 - config autoloader should validate format and error accordingly
 - create asset packager as system module or accessable such that other components can add resources to the package from their own happner.js
 - deal with large browser_crypto file (into cached /api/client and,or not served if no security and,or cachedd itself)
-- client `logout()`
+- MeshClient `logout()`
